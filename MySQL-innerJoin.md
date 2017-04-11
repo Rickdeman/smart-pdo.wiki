@@ -1,4 +1,4 @@
-# addinnerjoin - 1
+# addInnerJoin - 1
 
 Code: 
 
@@ -77,7 +77,7 @@ Result:
 		ON `spdo_licences`.`customerID` = `spdo_customer`.`ID`
 	WHERE 1
 
-# addinnerjoin - 2
+# addInnerJoin - 2
 
 Code: 
 
@@ -154,7 +154,7 @@ Result:
 		ON `spdo_licences`.`customerID` = `spdo_customer`.`ID`
 	WHERE 1
 
-# addinnerjoin - 3
+# addInnerJoin - 3
 
 Code: 
 

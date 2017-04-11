@@ -1,4 +1,4 @@
-# insert - 1
+# INSERT- 1
 
 Code: 
 
@@ -40,7 +40,7 @@ Result:
 		ON `spdo_licences`.`customerID` = `spdo_customer`.`ID`
 	WHERE 1
 
-# insert - 2
+# INSERT - 2
 
 Code: 
 

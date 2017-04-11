@@ -109,7 +109,7 @@ Code:
 	$table = $MySQL->getTable ( 'customer' );
 	$table->addWhere ( "ID", 1 )->addOr ( false )->addWhere ( "ID", 1 )->addWhere ( "ID", 1 );
 	$table->addOr ();
-	$table->addWhere ( "ID", 1 )->addOr ( false )->addWhere ( "ID", 1 )->addOr ( false )->addWhere ( "ID", 1 )->addOr ();
+	$table->addWhere ( "ID", 1 )->addWhere ( "ID", 1 )->addOr ( false )->addWhere ( "ID", 1 )->addOr ();
 	
 	/**
 	 *
@@ -138,5 +138,5 @@ Result:
 		FROM `spdo_customer`
 	WHERE 
 		( `ID` = ? OR `ID` = ? AND `ID` = ? ) OR
-		( `ID` = ? OR `ID` = ? OR `ID` = ? )
+		( `ID` = ? AND `ID` = ? OR `ID` = ? )
 

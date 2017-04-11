@@ -26,7 +26,7 @@ Code:
 
 Result: 
 
-	ID : ''
+	ID : '4'
 	SELECT
 		`spdo_customer`.`ID` as `customer.ID`, 
 		`spdo_customer`.`name` as `customer.Name`, 
